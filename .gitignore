@@ -1,0 +1,22 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ===== macOS =====
+.DS_Store
+__MACOSX/
+._*
+
+# ===== Virtual environments =====
+venv/
+.env/
+.envrc
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+
+# ===== Logs =====
+*.log
